@@ -1,0 +1,20 @@
+{
+  "courseCode": "",
+  "moduleCode": "",
+  "activityId": "look-and-say",
+  "activityTitleEN": "Look and Say",
+  "activityTitleVI": "Nhìn hình và nói",
+  "introductionImage": "",
+  "introductionImageAlt": "",
+  "maxRecordingSeconds": 30,
+  "questions": [
+    {
+      "id": "",
+      "image": "",
+      "imageAlt": "",
+      "prompt": "",
+      "modelAnswer": "",
+      "modelAudio": ""
+    }
+  ]
+}

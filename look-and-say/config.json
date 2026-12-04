@@ -1,0 +1,76 @@
+{
+  "courseCode": "FEN00",
+  "moduleCode": "02",
+  "activityId": "look-and-say",
+  "activityTitleEN": "Look and Say",
+  "activityTitleVI": "Nhìn hình và nói",
+  "introductionImage": "introduction.webp",
+  "introductionImageAlt": "A teacher wearing headphones and speaking into a microphone beside a laptop.",
+  "maxRecordingSeconds": 30,
+  "questions": [
+    {
+      "id": "q01",
+      "image": "q01.webp",
+      "imageAlt": "Two teachers greeting at school in the morning.",
+      "prompt": "Good ______. How are you?",
+      "modelAnswer": "Good morning. How are you?",
+      "modelAudio": ""
+    },
+    {
+      "id": "q02",
+      "image": "q02.webp",
+      "imageAlt": "Two teachers meeting and shaking hands.",
+      "prompt": "Nice to ______ you.",
+      "modelAnswer": "Nice to meet you.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q03",
+      "image": "q03.webp",
+      "imageAlt": "A teacher wearing a badge that reads Lan.",
+      "prompt": "My ______ is Lan.",
+      "modelAnswer": "My name is Lan.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q04",
+      "image": "q04.webp",
+      "imageAlt": "A teacher teaching students in a classroom.",
+      "prompt": "I am a ______.",
+      "modelAnswer": "I am a teacher.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q05",
+      "image": "q05.webp",
+      "imageAlt": "A teacher beside a board with mathematical equations.",
+      "prompt": "I teach ______.",
+      "modelAnswer": "I teach Mathematics.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q06",
+      "image": "q06.webp",
+      "imageAlt": "A teacher standing outside a primary school.",
+      "prompt": "I work at a primary ______.",
+      "modelAnswer": "I work at a primary school.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q07",
+      "image": "q07.webp",
+      "imageAlt": "A teacher introducing a colleague to another teacher.",
+      "prompt": "This is my ______.",
+      "modelAnswer": "This is my colleague.",
+      "modelAudio": ""
+    },
+    {
+      "id": "q08",
+      "image": "q08.webp",
+      "imageAlt": "Two teachers waving goodbye at the school gate.",
+      "prompt": "See you ______.",
+      "modelAnswer": "See you tomorrow.",
+      "modelAudio": ""
+    }
+  ]
+}
